@@ -18,7 +18,8 @@ Every choice shapes three hidden stats: **Humanity**, **Orchiness** and **Souls*
 
 ## 📸 Logo
 
-![Orco Interior Logo]<img width="1024" height="780" alt="Logo-Orco-Interior" src="https://github.com/user-attachments/assets/8f002c4e-c33f-4f49-8167-02ddfaa97126" />
+<img width="1536" height="1024" alt="Logo-Orco-Interior-sin-fondo" src="https://github.com/user-attachments/assets/c4b06765-179f-4e71-b4cb-f37d2b05a027" />
+
 
 ---
 
